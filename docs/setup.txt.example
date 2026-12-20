@@ -1,0 +1,14 @@
+# Copy this file to the SD card as  setup.txt  (root of the card), fill it in,
+# put the card in the board and turn it on. Lines starting with # are ignored.
+wifi=YourWiFiName
+password=YourWiFiPassword
+town=Springfield IL
+# Outside Window (optional). activity = bike, walk, run or any
+outside=on
+activity=walk
+# Optional limits (each on its own line):
+# coldest=40
+# hottest=85
+# gusts=30
+# rain=60
+# hours=1
