@@ -5,7 +5,7 @@ Your town's weather on a small e-paper screen, with spoken weather warnings and 
 Made for the **Waveshare ESP32-S3 1.54inch e-Paper AIoT Development Board (200x200)**. Search Amazon for "Waveshare ESP32-S3 1.54inch e-Paper AIoT".
 
 <p>
-<img src="images/01-main.png" width="200"> <img src="images/02-forecast.png" width="200"> <img src="images/03-alerts.png" width="200"> <img src="images/08-outside-window.png" width="200">
+<img src="images/photos/photo-1-main.jpg" width="400"> <img src="images/photos/photo-5-walk-check.jpg" width="400">
 </p>
 
 ## What it does
@@ -17,7 +17,13 @@ Made for the **Waveshare ESP32-S3 1.54inch e-Paper AIoT Development Board (200x2
 - **No phone?** Use a laptop or tablet, or put a `setup.txt` file on the SD card.
 - **SD card weather log** (optional), plus **Reset to default** for moving it to a new house.
 
-## Pages
+## On the real board
+| | | | |
+|---|---|---|---|
+| <img src="images/photos/photo-1-main.jpg" width="200"><br>Main | <img src="images/photos/photo-2-forecast.jpg" width="200"><br>5-day Forecast | <img src="images/photos/photo-3-wind.jpg" width="200"><br>Wind | <img src="images/photos/photo-4-sun-moon.jpg" width="200"><br>Sun & Moon |
+| <img src="images/photos/photo-5-walk-check.jpg" width="200"><br>Outside Window (Walk) | <img src="images/photos/photo-6-setup-qr.jpg" width="200"><br>Setup QR codes | <img src="images/photos/photo-7-is-this-right.jpg" width="200"><br>Is this right? | <img src="images/photos/photo-8-start-screen.jpg" width="200"><br>Start screen |
+
+## Every page (simulator)
 | | | | |
 |---|---|---|---|
 | <img src="images/01-main.png" width="180"><br>Main | <img src="images/02-forecast.png" width="180"><br>Forecast | <img src="images/03-alerts.png" width="180"><br>Alerts | <img src="images/04-next-12-hours.png" width="180"><br>Next 12 Hours |
